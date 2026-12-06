@@ -1,0 +1,5 @@
+version,split,precision@0.5,recall@0.5,F1@0.5,F1 (val-tuned thr),PR-AUC,cost ($)
+V1 LogReg + 1:1 undersampling,random,0.034,0.887,0.065,0.618,0.497,3873.79
+V2 RandForest + 10:1 undersampling,random,0.542,0.817,0.652,0.771,0.65,3836.04
+V1 LogReg + 1:1 undersampling,temporal,0.023,0.865,0.045,0.548,0.409,3394.81
+V2 RandForest + 10:1 undersampling,temporal,0.31,0.769,0.442,0.753,0.715,2943.81
