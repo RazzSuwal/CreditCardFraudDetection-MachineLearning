@@ -5,6 +5,6 @@ change strategy,LogisticRegression,undersampling,0.583,0.673,0.625,0.561,3038.81
 change strategy,LogisticRegression,smote,0.733,0.635,0.68,0.699,2969.47
 change strategy,LogisticRegression,cost_sensitive,0.81,0.654,0.723,0.68,2914.57
 change model,RandomForest,none,0.881,0.712,0.787,0.727,2623.06
-change model,XGBoost,none,0.86,0.712,0.779,0.736,2588.93
+change model,XGBoost,none,0.85,0.654,0.739,0.721,2955.34
 change model,MLP,none,0.929,0.75,0.83,0.765,2582.4
 change model,IsolationForest,none,0.029,0.212,0.05,0.021,7023.95

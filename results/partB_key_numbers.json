@@ -1,0 +1,41 @@
+{
+  "settings": {
+    "QUICK": true,
+    "SEEDS": [
+      42
+    ],
+    "FP_COST": 5.0,
+    "RESAMPLE_RATIO": 0.1,
+    "USE_V_COLS": false,
+    "SAMPLE_FRAC": 1.0,
+    "n_features_ieee": 52
+  },
+  "ieee_raw_rows": 590540,
+  "ieee_raw_frauds": 20663,
+  "ieee_duplicates": 23,
+  "ieee_clean_rows": 590517,
+  "ieee_clean_frauds": 20658,
+  "ieee_days": 183,
+  "ieee_test_frauds": 3083,
+  "ieee_no_model_cost": 469608.5207853317,
+  "ieee_best_f1_config": [
+    "RandomForest",
+    "smote"
+  ],
+  "ieee_error_analysis": "frauds in test: 3083 | caught: 1321 | missed: 1762 | false alarms: 989\nMedian amount caught: $47.71 | missed: $87.00\nMoney lost to missed fraud: $313,616.20 of $469,608.52 (66.8%)",
+  "ieee_xgb_shap_strategy": "class_weight",
+  "ieee_shap_top10": {
+    "C1": 0.2957000136375427,
+    "C14": 0.2759000062942505,
+    "C5": 0.25200000405311584,
+    "C8": 0.1559000015258789,
+    "D3": 0.14640000462532043,
+    "D2": 0.1428000032901764,
+    "card6": 0.14239999651908875,
+    "M4": 0.13850000500679016,
+    "TransactionAmt": 0.12770000100135803,
+    "C13": 0.09520000219345093
+  },
+  "spearman_f1": 0.4595712998939728,
+  "spearman_pr_auc": 0.5714285714285714
+}
