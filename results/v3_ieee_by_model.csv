@@ -1,0 +1,6 @@
+model,f1,pr_auc,cost
+IsolationForest,0.053,0.038,470441.445
+LogisticRegression,0.242,0.182,344169.527
+MLP,0.371,0.356,317147.364
+RandomForest,0.483,0.437,319955.628
+XGBoost,0.446,0.438,305738.039

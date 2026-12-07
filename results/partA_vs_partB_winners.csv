@@ -1,0 +1,3 @@
+,best by F1,best by PR-AUC,lowest cost,best strategy (avg F1),best model (avg F1)
+Kaggle (Part A),"('MLP', 'none')","('RandomForest', 'class_weight')","('MLP', 'none')",cost_sensitive,MLP
+IEEE-CIS (Part B),"('RandomForest', 'smote')","('XGBoost', 'undersampling')","('LogisticRegression', 'cost_sensitive')",smote,RandomForest

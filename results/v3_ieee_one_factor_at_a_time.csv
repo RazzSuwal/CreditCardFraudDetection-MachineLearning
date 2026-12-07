@@ -1,0 +1,10 @@
+factor changed,model,strategy,precision,recall,f1,pr_auc,cost
+change strategy,LogisticRegression,none,0.258,0.291,0.274,0.217,383844.413
+change strategy,LogisticRegression,class_weight,0.21,0.266,0.235,0.173,382817.486
+change strategy,LogisticRegression,undersampling,0.242,0.288,0.263,0.201,379889.816
+change strategy,LogisticRegression,smote,0.247,0.299,0.27,0.206,375290.872
+change strategy,LogisticRegression,cost_sensitive,0.127,0.254,0.169,0.111,199005.047
+change model,RandomForest,none,0.538,0.447,0.489,0.444,315994.641
+change model,XGBoost,none,0.475,0.444,0.459,0.464,315209.343
+change model,MLP,none,0.473,0.328,0.387,0.382,338691.928
+change model,IsolationForest,none,0.05,0.055,0.053,0.038,470441.445

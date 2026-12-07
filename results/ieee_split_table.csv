@@ -1,0 +1,4 @@
+split,rows (temporal),frauds (temporal),frauds (random),fraud rate (temporal)
+train,413361,14534,14461,3.516%
+validation,88578,3041,3099,3.433%
+test,88578,3083,3098,3.481%
